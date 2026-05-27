@@ -1,0 +1,7 @@
+anthropic==0.40.0
+google-analytics-data==0.18.13
+google-auth==2.37.0
+google-auth-httplib2==0.2.0
+requests==2.32.3
+python-dotenv==1.0.1
+slack-sdk==3.33.5

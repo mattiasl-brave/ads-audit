@@ -216,3 +216,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ad Performance Routine — project-specific
+reports/
+.baseline_cache/
+.token_cache/
+linkedin_token_cache.json
+*_token_cache.json
+*_cache.json
+service_account*.json
+service-account*.json
+credentials*.json
+google-credentials*.json
+*.pickle
+token.json
